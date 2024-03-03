@@ -98,6 +98,9 @@ experiences:
         time: 2021 Nov - Present
         company: Binance, Singapore
         details: |
+          The leading cryptocurrency trading platform, working as a senior QA Engineer in KYC BU. Fully responsible for kyc and compliance related requirements.
+          Team runs with Agile and each 2 weeks as a sprint, fast Iteration. My daily work routine is to update progress on the task i am working on and call out if there are any risks or blocks. 
+          Work with PM and Dev closely to deliver features to production.
             - Daily standup and progress update
             - Requirements study and analyze
             - Test case design/review/executing
@@ -108,6 +111,7 @@ experiences:
         time: 2019 Dec - 2021 Nov
         company: Alipay, Singapore
         details: |
+          By providing both SDK & API integration for our customers, ZOLOZ combines biometrics, industry-leading spoof detection and Optical Character Recognition for a comprehensive solution set that protects, connects and enhances user identity.
             - Requirements study and analyze
             - Support weekly release on SaaS service
             - Implement and execute both manual and automation test cases for API
@@ -117,6 +121,7 @@ experiences:
         time: 2017 Nov - 2019 Dec
         company: DBS, Singapore
         details: |
+          With the project testing approach being 30% manual and agile approach as the project management; automation testing is highly dependent as the testing approach for the project.
             - Requirements study and analyze
             - Design, develop and maintain automated testing process, framework & scripts
             - Write and implement automation test cases for Web, API and mobile environment using Selenium Webdriver and Appium
@@ -180,24 +185,24 @@ experiences:
 #            Praesent felis nibh, eleifend id eleifend id, dictum id enim. 
 #            Praesent venenatis erat non augue suscipit consectetur. 
         
-projects:
-    title: Projects
-    intro: >
+#projects:
+#    title: Projects
+#    intro: >
 #      You can list your side projects in this
 #      section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 #      Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-    assignments:
-      - title: BINANCE
-      #  link: "#hook"
-        tagline: "The leading cryptocurrency trading platform, working as a senior QA Engineer in KYC BU. Fully responsible for kyc and compliance related requirements. Team runs with Agile and each 2 weeks as a sprint, fast Iteration. My daily work routine is to update progress on the task i am working on and call out if there are any risks or blocks. Work with PM and Dev closely to deliver features to production."
+#    assignments:
+#      - title: BINANCE
+#      #  link: "#hook"
+#        tagline: "The leading cryptocurrency trading platform, working as a senior QA Engineer in KYC BU. Fully responsible for kyc and compliance related requirements. Team runs with Agile and each 2 weeks as a sprint, fast Iteration. My daily work routine is to update progress on the task i am working on and call out if there are any risks or blocks. Work with PM and Dev closely to deliver features to production."
 
-      - title: ZOLOZ
-      #  link: "#"
-        tagline: "By providing both SDK & API integration for our customers, ZOLOZ combines biometrics, industry-leading spoof detection and Optical Character Recognition for a comprehensive solution set that protects, connects and enhances user identity."
+#      - title: ZOLOZ
+#      #  link: "#"
+#        tagline: "By providing both SDK & API integration for our customers, ZOLOZ combines biometrics, industry-leading spoof detection and Optical Character Recognition for a comprehensive solution set that protects, connects and enhances user identity."
 
-      - title: DIGI TW
-      #  link: "#"
-        tagline: "With the project testing approach being 30% manual and agile approach as the project management; automation testing is highly dependent as the testing approach for the project."
+#      - title: DIGI TW
+#      #  link: "#"
+#        tagline: "With the project testing approach being 30% manual and agile approach as the project management; automation testing is highly dependent as the testing approach for the project."
 
       #- title: Atom
       #  link: "#"
