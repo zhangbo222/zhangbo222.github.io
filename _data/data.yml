@@ -14,11 +14,11 @@ sidebar:
 
     # Sidebar links
     email: zhang890222@gmail.com
-    phone: 65 8793 1003
-    timezone: Singapore Timezone
+    phone: (+65) 8793 1003
+#    timezone: Singapore Timezone
     citizenship: 
 #    website: blog.webjeda.com #do not add http://
-    linkedin: bo-zhang-0ab018160
+#    linkedin: bo-zhang-0ab018160
 #    xing: alandoe
     github: zhangbo222
 #    telegram: # add your nickname without '@' sign
@@ -28,7 +28,7 @@ sidebar:
     stack-overflow: # Number/Username, e.g. 123456/alandoe
     codewars:
     goodreads: # Number-Username, e.g. 123456-alandoe
-    pdf: http://www.africau.edu/images/default/sample.pdf
+#    pdf: http://www.africau.edu/images/default/sample.pdf
 
     languages:
       title: Languages
@@ -45,20 +45,27 @@ sidebar:
     interests:
       title: Interests
       info:
-        - item: Climbing
+        - item: Gaming
           link:
 
-        - item: Games
+        - item: Photography
           link:
 
-        - item: Cooking
+        - item: Foodie
           link:
 
 career-profile:
     title: Career Profile
     summary: |
-      I am a Software Testing Engineer Specialist in both manual and automation with over 12 years working experience in bank and fintech domain
-      
+      I am a Software Testing Engineer Specialist in both manual and automation with over 12 years working experience in bank and fintech domain. I have solid understanding of softerware development life cycle. In my past work experience i have been highly ranked
+      as excellent team player by both PM and developers, by helping developers quickly locate the issue from code level and collaborate with PM to deliver features with highest quality. Below listed are my technical skills
+      - Experienced in java
+      - Experienced in Jenkins pipeline
+      - Experienced in Selenium and Appium automation testing
+      - Experienced in BDD testing with Cucumber/Jbehave
+      - Experienced in AliCloud/Linux/Git/SQL
+
+
 education:
     title: Education
     info:
@@ -91,25 +98,35 @@ experiences:
         time: 2021 Nov - Present
         company: Binance, Singapore
         details: |
-            - Requirements analysis and effort estimation
-            - Daily standup meeting, progress updates and issue tracking
-            - Design detailed test cases and test plan
-            - Allocate team QA resource reasonably
+            - Daily standup and progress update
+            - Requirements study and analyze
+            - Test case design/review/executing
+            - Feature release and online verification
+            - PROD issue support and analyze
+            - Implement API and E2E automation cases
       - role: Senior QA Engineer
         time: 2019 Dec - 2021 Nov
         company: Alipay, Singapore
         details: |
-            - Requirements analysis and case design
-            - Task testing with postman
-            - Integrate API automation with dev code and build on jenkins pipeline
-            - Build self service platform for business testing purpose
+            - Requirements study and analyze
+            - Support weekly release on SaaS service
+            - Implement and execute both manual and automation test cases for API
+            - Jenkins CI/CD contributions
+            - Setup and optimize automation framework
       - role: Senior QA Engineer
         time: 2017 Nov - 2019 Dec
         company: DBS, Singapore
         details: |
-            - Requirements analysis and BDD story design based on JBhave
-            - Daily standup meeting, progress updates and issue tracking
-            - Design, automate and maintain UI automation cases for both web and app
+            - Requirements study and analyze
+            - Design, develop and maintain automated testing process, framework & scripts
+            - Write and implement automation test cases for Web, API and mobile environment using Selenium Webdriver and Appium
+            - Automation framework setup, integrated with Finacle and IAM API to support automation script
+            - Using Bitbucket and Git to maintain our code
+            - Contribute to agility by integrating automated test through CICD pipeline
+            - Setting and running daily health check on Jenkins
+            - Develop test strategies, plans, test scenarios, test cases through BDD story implementation of Jbehave
+            - Defect tracking and execution status through the use of Jira and Zephyr
+            - JAVA knowledge share within QA team weekly
       - role: Senior QA Engineer
         time: 2016 Jun - 2017 Nov
         company: Ping An, China
@@ -170,17 +187,17 @@ projects:
 #      section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 #      Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
     assignments:
-      - title: Binance
+      - title: BINANCE
       #  link: "#hook"
-        tagline: "A responsive website template designed to help startups promote, market and sell their products."
+        tagline: "The leading cryptocurrency trading platform, working as a senior QA Engineer in KYC BU. Fully responsible for kyc and compliance related requirements. Team runs with Agile and each 2 weeks as a sprint, fast Iteration. My daily work routine is to update progress on the task i am working on and call out if there are any risks or blocks. Work with PM and Dev closely to deliver features to production."
 
       - title: ZOLOZ
       #  link: "#"
-        tagline: "A responsive website template designed to help web developers/designers market their services."
+        tagline: "By providing both SDK & API integration for our customers, ZOLOZ combines biometrics, industry-leading spoof detection and Optical Character Recognition for a comprehensive solution set that protects, connects and enhances user identity."
 
       - title: DIGI TW
       #  link: "#"
-        tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+        tagline: "With the project testing approach being 30% manual and agile approach as the project management; automation testing is highly dependent as the testing approach for the project."
 
       #- title: Atom
       #  link: "#"
@@ -254,4 +271,4 @@ skills:
 #        level: 60%
 
 footer: >
-    Designed with <i class="fas fa-heart"></i> by Zhang Bo</a>
+    Designed with <i class="fas fa-heart"></i> by Bo Z</a>
