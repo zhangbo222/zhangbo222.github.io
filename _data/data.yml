@@ -95,6 +95,20 @@ experiences:
     title: Experiences
     info:FF
       - role: Senior QA Engineer
+        time: 2021 Nov - Present
+        company: Web3, Singapore
+        details: |
+          The leading cryptocurrency trading platform, working as a senior QA Engineer in KYC BU. Fully responsible for kyc and compliance related requirements.
+          Team runs with Agile and each 2 weeks as a sprint, fast Iteration. My daily work routine is to update progress on the task i am working on and call out if there are any risks or blocks. 
+          Work with PM and Dev closely to deliver features to production.
+            - Daily standup and progress update
+            - Requirements study and analyze
+            - Test case design/review/executing
+            - Feature release and online verification
+            - PROD issue support and analyze
+            - Implement API and E2E automation cases
+            - Enhance test efficiency with AI
+      - role: Senior QA Engineer
         time: 2019 Dec - 2021 Nov
         company: Alipay, Singapore
         details: |
