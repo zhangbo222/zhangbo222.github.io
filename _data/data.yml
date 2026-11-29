@@ -57,13 +57,14 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      I am a Software Testing Engineer Specialist in both manual and automation with over 12 years working experience in bank and fintech domain. I have solid understanding of softerware development life cycle. In my past work experience i have been highly ranked
+      I am a Software Testing Engineer Specialist in both manual and automation with over 15 years working experience in bank and fintech domain. I have solid understanding of softerware development life cycle. In my past work experience i have been highly ranked
       as excellent team player by both PM and developers, by helping developers quickly locate the issue from code level and collaborate with PM to deliver features with highest quality. Below listed are my technical skills
       - Experienced in java
       - Experienced in Jenkins pipeline
-      - Experienced in Selenium and Appium automation testing
+      - Experienced in Selenium and Cypress automation testing
       - Experienced in BDD testing with Cucumber/Jbehave
       - Experienced in AliCloud/Linux/Git/SQL
+      - Experienced in AI vibe coding and testing
 
 
 education:
@@ -265,7 +266,7 @@ skills:
         level: 80%
 
       - name: Cypress
-        level: 40%
+        level: 80%
 
       - name: SQL
         level: 65%
